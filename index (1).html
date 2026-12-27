@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Life Fans | Energy Saver AC/DC & Ceiling Fans Since 1984</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f8fafc; color: #1e293b; line-height: 1.6; }
+        a { text-decoration: none; }
+
+        .top-bar { background: #0B3D91; color: #fff; text-align: center; padding: 10px 15px; font-size: 13px; font-weight: 500; }
+        .badge-red { background: #D9232E; color: #fff; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 700; text-transform: uppercase; margin-right: 6px; }
+
+        header { position: sticky; top: 0; z-index: 100; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+        .nav-container { max-width: 1200px; margin: auto; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; }
+        .logo-box { display: flex; align-items: center; gap: 12px; }
+        .sl-badge { background: #fbbf24; border: 2px solid #0f172a; padding: 4px 10px; border-radius: 6px; text-align: center; line-height: 1; }
+        .sl-badge small { display: block; font-size: 9px; font-weight: 800; color: #0f172a; }
+        .sl-badge span { font-size: 20px; font-weight: 900; color: #D9232E; }
+        .brand-title { font-size: 22px; font-weight: 900; line-height: 1; }
+        .brand-title .blue { color: #0B3D91; }
+        .brand-title .red { color: #D9232E; }
+        .brand-sub { font-size: 11px; color: #64748b; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
+        .nav-links { display: flex; gap: 25px; }
+        .nav-links a { color: #475569; font-weight: 600; font-size: 14px; transition: 0.2s; }
+        .nav-links a:hover { color: #0B3D91; }
+        .btn-wa-sm { background: #10b981; color: #fff; padding: 10px 18px; border-radius: 8px; font-weight: 700; font-size: 14px; }
+
+        .hero { background: linear-gradient(135deg, #0f172a 0%, #0B3D91 100%); color: #fff; padding: 60px 20px; }
+        .hero-grid { max-width: 1200px; margin: auto; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: center; }
+        .pill-gold { display: inline-block; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25); color: #fcd34d; padding: 6px 14px; border-radius: 50px; font-size: 13px; font-weight: 600; margin-bottom: 18px; }
+        .hero h1 { font-size: 42px; font-weight: 900; line-height: 1.2; margin-bottom: 18px; }
+        .hero h1 span { color: #fbbf24; }
+        .hero p { color: #cbd5e1; font-size: 17px; margin-bottom: 25px; }
+        .stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 30px; }
+        .stat-box { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); padding: 14px; border-radius: 10px; }
+        .stat-box strong { display: block; font-size: 15px; color: #fbbf24; }
+        .stat-box span { font-size: 12px; color: #cbd5e1; }
+        .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+        .btn-primary { background: #D9232E; color: #fff; padding: 15px 28px; border-radius: 10px; font-weight: 700; font-size: 16px; }
+        .btn-outline { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3); color: #fff; padding: 15px 28px; border-radius: 10px; font-weight: 700; font-size: 16px; }
+
+        .showcase-card { background: #fff; color: #0f172a; border-radius: 18px; padding: 24px; border: 4px solid #fbbf24; box-shadow: 0 20px 40px rgba(0,0,0,0.35); position: relative; }
+        .card-tag { position: absolute; top: -14px; right: 20px; background: #D9232E; color: #fff; font-size: 11px; font-weight: 800; padding: 4px 12px; border-radius: 50px; text-transform: uppercase; }
+        .showcase-card h3 { font-size: 21px; font-weight: 800; text-align: center; margin-bottom: 4px; }
+        .showcase-card .sub { text-align: center; font-size: 13px; color: #64748b; margin-bottom: 14px; }
+        .showcase-img { width: 100%; height: 220px; object-fit: contain; border-radius: 12px; background: #fff; margin-bottom: 14px; border: 1px solid #e2e8f0; padding: 6px; }
+        .spec-list { list-style: none; margin-bottom: 16px; font-size: 14px; }
+        .spec-list li { display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid #f1f5f9; }
+        .spec-list li strong { color: #0B3D91; }
+        .btn-call { display: block; width: 100%; text-align: center; background: #0B3D91; color: #fff; padding: 13px; border-radius: 10px; font-weight: 700; }
+
+        .trust-strip { background: #fff; border-bottom: 1px solid #e2e8f0; padding: 28px 20px; }
+        .trust-grid { max-width: 1200px; margin: auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; text-align: center; }
+        .trust-item { background: #f8fafc; padding: 16px; border-radius: 12px; border: 1px solid #e2e8f0; }
+        .trust-item h4 { color: #0B3D91; font-size: 16px; font-weight: 800; }
+        .trust-item p { font-size: 12px; color: #64748b; margin-top: 4px; }
+
+        .section { max-width: 1200px; margin: auto; padding: 70px 20px; }
+        .sec-header { text-align: center; max-width: 700px; margin: 0 auto 45px; }
+        .sec-header span { color: #D9232E; font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; }
+        .sec-header h2 { font-size: 34px; font-weight: 900; color: #0f172a; margin: 8px 0 12px; }
+        .sec-header p { color: #64748b; font-size: 15px; }
+
+        .products-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+        .product-card { background: #fff; border-radius: 16px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(0,0,0,0.04); display: flex; flex-direction: column; justify-content: space-between; }
+        .product-img { width: 100%; height: 210px; object-fit: contain; background: #fff; padding: 8px; border-bottom: 1px solid #f1f5f9; }
+        .product-body { padding: 20px; }
+        .p-tag { display: inline-block; background: #dcfce7; color: #166534; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 50px; margin-bottom: 10px; }
+        .product-body h3 { font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 8px; }
+        .product-body p { font-size: 13.5px; color: #475569; line-height: 1.5; }
+        .product-footer { padding: 14px 20px; border-top: 1px solid #f1f5f9; background: #f8fafc; }
+        .product-footer a { color: #0B3D91; font-weight: 700; font-size: 14px; display: flex; justify-content: space-between; align-items: center; }
+
+        .dark-section { background: #0f172a; color: #fff; padding: 70px 20px; }
+        .calc-grid { max-width: 1200px; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 45px; align-items: center; }
+        .adv-list { margin-top: 25px; display: flex; flex-direction: column; gap: 18px; }
+        .adv-item { display: flex; gap: 14px; align-items: flex-start; }
+        .check-circle { background: #10b981; color: #0f172a; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 900; flex-shrink: 0; margin-top: 3px; }
+        .calc-box { background: #fff; color: #0f172a; padding: 30px; border-radius: 18px; }
+        .slider-group { margin: 20px 0; }
+        .slider-label { display: flex; justify-content: space-between; font-weight: 700; font-size: 14px; margin-bottom: 8px; }
+        input[type=range] { width: 100%; accent-color: #0B3D91; cursor: pointer; }
+        .savings-result { background: #ecfdf5; border: 2px solid #10b981; padding: 20px; border-radius: 12px; text-align: center; margin: 20px 0; }
+        .savings-result .amount { font-size: 32px; font-weight: 900; color: #047857; margin: 4px 0; }
+        .btn-wa-full { display: block; width: 100%; text-align: center; background: #10b981; color: #fff; padding: 15px; border-radius: 10px; font-weight: 800; font-size: 16px; }
+
+        footer { background: #090d16; color: #94a3b8; padding: 55px 20px 25px; }
+        .footer-grid { max-width: 1200px; margin: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 35px; padding-bottom: 35px; border-bottom: 1px solid #1e293b; }
+        footer h4 { color: #fff; font-size: 18px; margin-bottom: 14px; }
+        footer p { font-size: 14px; margin-bottom: 8px; }
+        .copyright { text-align: center; font-size: 12px; padding-top: 22px; color: #64748b; }
+        .float-wa { position: fixed; bottom: 22px; right: 22px; background: #25D366; color: #fff; padding: 14px 20px; border-radius: 50px; font-weight: 800; font-size: 14px; box-shadow: 0 8px 25px rgba(37,211,102,0.45); z-index: 999; }
+
+        @media (max-width: 900px) {
+            .hero-grid, .calc-grid { grid-template-columns: 1fr; }
+            .products-grid, .trust-grid { grid-template-columns: repeat(2, 1fr); }
+            .nav-links { display: none; }
+            .hero h1 { font-size: 32px; }
+        }
+        @media (max-width: 550px) {
+            .products-grid, .footer-grid, .stats-row { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <span class="badge-red">Direct Factory</span>
+        No Middleman! Order Directly from Our Gujranwala Production Plant at Wholesale Rates &bull; <strong>2 Years Warranty</strong>
+    </div>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo-box">
+                <div class="sl-badge"><small>SINCE 1984</small><span>SL</span></div>
+                <div>
+                    <div class="brand-title"><span class="blue">SUPER</span> <span class="red">LIFE</span></div>
+                    <div class="brand-sub">Electrical Industries</div>
+                </div>
+            </div>
+            <nav class="nav-links">
+                <a href="#products">Our Fans</a>
+                <a href="#why-us">Why Super Life</a>
+                <a href="#savings">30W Calculator</a>
+                <a href="#contact">Factory Contact</a>
+            </nav>
+            <a href="https://wa.me/923325392236?text=Assalam-o-Alaikum!%20Mujhe%20Super%20Life%20Fans%20ki%20factory%20rate%20list%20chahiye." target="_blank" class="btn-wa-sm">WhatsApp Rate List</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-grid">
+            <div>
+                <div class="pill-gold">&#9733; Manufacturing Legacy Since 1984 &bull; ISO 9001:2020 Certified</div>
+                <h1>Cut Your Electricity Bill by 70% with <span>30-Watt AC/DC</span> Fans</h1>
+                <p>Buy directly from <strong>Super Life Electrical Industries (Gujranwala)</strong>. Crafted with <strong>99.9% Pure Copper Wire</strong> for maximum airflow, zero middleman markup, and a solid <strong>2-Year Warranty</strong>.</p>
+                <div class="stats-row">
+                    <div class="stat-box"><strong>Just 30 Watts</strong><span>At Top Speed</span></div>
+                    <div class="stat-box"><strong>Factory Direct</strong><span>Wholesale Prices</span></div>
+                    <div class="stat-box"><strong>2 Years Warranty</strong><span>99.9% Pure Copper</span></div>
+                </div>
+                <div class="hero-btns">
+                    <a href="https://wa.me/923325392236?text=Assalam-o-Alaikum%20Ch.%20Shafique%20Sahib!%20Mujhe%20direct%20factory%20se%20fans%20order%20karne%20hain." target="_blank" class="btn-primary">Order Direct on WhatsApp</a>
+                    <a href="#products" class="btn-outline">Explore Fan Range</a>
+                </div>
+            </div>
+
+            <div class="showcase-card">
+                <div class="card-tag">Factory Outlet</div>
+                <h3>Super Life Fancy AC/DC Series</h3>
+                <p class="sub">Runs on Both 220V WAPDA &amp; 12V Solar / Battery</p>
+                <img src="acdc-fan.jpg" alt="Super Life AC/DC Fan" class="showcase-img">
+                <ul class="spec-list">
+                    <li><span>Power Consumption:</span> <strong>30 Watts (Max Speed)</strong></li>
+                    <li><span>Motor Winding:</span> <strong>99.9% Pure Copper Wire</strong></li>
+                    <li><span>Pricing Model:</span> <strong>Direct Factory Wholesale</strong></li>
+                    <li><span>Warranty:</span> <strong>2 Full Years</strong></li>
+                </ul>
+                <a href="tel:03009641175" class="btn-call">Call Plant: 0300-9641175</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="trust-strip">
+        <div class="trust-grid">
+            <div class="trust-item"><h4>ISO 9001:2020</h4><p>Certified Quality Management</p></div>
+            <div class="trust-item"><h4>99.9% Pure Copper</h4><p>Heavy-Duty Long Life Winding</p></div>
+            <div class="trust-item"><h4>100% Export Quality</h4><p>Made in Pakistan Excellence</p></div>
+            <div class="trust-item"><h4>Since 1984</h4><p>40+ Years of Engineering Trust</p></div>
+        </div>
+    </section>
+
+    <section id="products" class="section">
+        <div class="sec-header">
+            <span>Complete Manufacturing Range</span>
+            <h2>Every Fan Type Manufactured Under One Roof</h2>
+            <p>Whether you need a single fan for your home or bulk stock for your showroom, get factory-fresh units directly from our G.T. Road, Gujranwala plant.</p>
+        </div>
+
+        <div class="products-grid">
+            <div class="product-card">
+                <div>
+                    <img src="acdc-fan.jpg" alt="AC/DC Inverter Fan" class="product-img">
+                    <div class="product-body">
+                        <span class="p-tag">30W Best Seller</span>
+                        <h3>AC/DC Inverter Fans</h3>
+                        <p>Consumes only <strong>30 Watts</strong> at full speed. Works seamlessly on solar panels, batteries, and regular WAPDA power with RF remote control.</p>
+                    </div>
+                </div>
+                <div class="product-footer">
+                    <a href="https://wa.me/923325392236?text=Assalam-o-Alaikum!%20Mujhe%20AC/DC%20Inverter%20Fans%20ki%20factory%20price%20chahiye." target="_blank"><span>Ask Factory Price</span><span>&rarr;</span></a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div>
+                    <img src="ceiling-fan.jpg" alt="Ceiling Fan" class="product-img">
+                    <div class="product-body">
+                        <span class="p-tag" style="background:#dbeafe; color:#1e40af;">Fancy &amp; Standard</span>
+                        <h3>Ceiling Fans</h3>
+                        <p>Designer wooden-finish fancy models and classic high-air-throw ceiling fans built with noiseless double ball bearings.</p>
+                    </div>
+                </div>
+                <div class="product-footer">
+                    <a href="https://wa.me/923325392236?text=Assalam-o-Alaikum!%20Mujhe%20Ceiling%20Fans%20ki%20catalogue%20aur%20price%20chahiye." target="_blank"><span>Ask Factory Price</span><span>&rarr;</span></a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div>
+                    <img src="pedestal-fan.jpg" alt="Pedestal Fan" class="product-img">
+                    <div class="product-body">
+                        <span class="p-tag" style="background:#fee2e2; color:#991b1b;">Heavy Duty</span>
+                        <h3>Pedestal Fans</h3>
+                        <p>High-velocity Eco Supreme 20" stand fans with heavy metal base, adjustable height, and powerful copper motor.</p>
+                    </div>
+                </div>
+                <div class="product-footer">
+                    <a href="https://wa.me/923325392236?text=Assalam-o-Alaikum!%20Mujhe%20Pedestal%20Fans%20ki%20factory%20price%20chahiye." target="_blank"><span>Ask Factory Price</span><span>&rarr;</span></a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div>
+                    <img src="wall-fan.jpg" alt="Wall Mounting Fan" class="product-img">
+                    <div class="product-body">
+                        <span class="p-tag" style="background:#fef3c7; color:#92400e;">Space Saving</span>
+                        <h3>Wall Mounting &amp; Bracket Fans</h3>
+                        <p>Wide-angle oscillating bracket fans ideal for shops, offices, kitchens, and halls where floor space matters.</p>
+                    </div>
+                </div>
+                <div class="product-footer">
+                    <a href="https://wa.me/923325392236?text=Assalam-o-Alaikum!%20Mujhe%20Wall%20Mounting%20Fans%20ki%20factory%20price%20chahiye." target="_blank"><span>Ask Factory Price</span><span>&rarr;</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-us" class="dark-section">
+        <div class="calc-grid">
+            <div>
+                <span style="color:#fbbf24; font-weight:800; font-size:13px; text-transform:uppercase;">Direct-To-Customer Advantage</span>
+                <h2 style="font-size:34px; font-weight:900; margin:10px 0 16px;">Why Pay Retail Markups When You Can Buy Straight From Our Plant?</h2>
+                <p style="color:#cbd5e1;">Traditional fan brands pass through distributors, wholesalers, and retail shops—adding 30% to 40% extra cost to your bill. At <strong>Super Life Electrical Industries</strong>, you buy directly from our manufacturing facility on G.T. Road, Gujranwala.</p>
+                <div class="adv-list">
+                    <div class="adv-item"><div class="check-circle">&#10003;</div><div><h4 style="font-size:17px;">Zero Middleman Commission</h4><p style="font-size:14px; color:#94a3b8;">True wholesale factory rates available for both single home buyers and bulk dealers.</p></div></div>
+                    <div class="adv-item"><div class="check-circle">&#10003;</div><div><h4 style="font-size:17px;">Genuine 2-Year Warranty</h4><p style="font-size:14px; color:#94a3b8;">Direct manufacturer support with 100% pure copper winding guarantee.</p></div></div>
+                    <div class="adv-item"><div class="check-circle">&#10003;</div><div><h4 style="font-size:17px;">Nationwide Delivery Across Pakistan</h4><p style="font-size:14px; color:#94a3b8;">Safe, factory-packed dispatch straight from Gujranwala to your doorstep.</p></div></div>
+                </div>
+            </div>
+
+            <div id="savings" class="calc-box">
+                <h3 style="font-size:24px; font-weight:900;">30W Energy Saver Calculator</h3>
+                <p style="font-size:14px; color:#64748b;">See how much you save every year by switching from old 100W fans to Super Life 30W AC/DC Fans.</p>
+                <div class="slider-group">
+                    <div class="slider-label"><span>Number of Fans:</span><span id="fanCountDisplay" style="color:#0B3D91;">4 Fans</span></div>
+                    <input type="range" id="fanCount" min="1" max="20" value="4">
+                </div>
+                <div class="slider-group">
+                    <div class="slider-label"><span>Daily Usage (Hours):</span><span id="hoursDisplay" style="color:#0B3D91;">16 Hours/day</span></div>
+                    <input type="range" id="hoursCount" min="4" max="24" value="16">
+                </div>
+                <div class="savings-result">
+                    <span style="font-size:12px; font-weight:800; color:#065f46; text-transform:uppercase;">Estimated Yearly Savings</span>
+                    <div id="yearlySavings" class="amount">Rs. 45,990 / year</div>
+                    <small style="color:#64748b;">*Calculated at ~Rs. 60/unit electricity tariff vs standard 100W fan</small>
+                </div>
+                <a href="https://wa.me/923325392236?text=Assalam-o-Alaikum!%20Main%20apne%20ghar%20ke%20liye%2030W%20AC/DC%20fans%20order%20karna%20chahta%20hoon." target="_blank" class="btn-wa-full">Claim Factory Discount on WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-grid">
+            <div>
+                <h4>SUPER LIFE Electrical Industries</h4>
+                <p>Leading manufacturer of Energy Saver AC/DC, Ceiling, Pedestal, and Wall Mounting fans in Pakistan since 1984.</p>
+                <p style="font-size:12px; color:#64748b;">ISO 9001:2020 Certified &bull; Made in Pakistan</p>
+            </div>
+            <div>
+                <h4>Direct Factory Contact</h4>
+                <p style="color:#fbbf24; font-weight:700;">Ch. M. Shafique Kamboh (Managing Director)</p>
+                <p>Phone: <a href="tel:03009641175" style="color:#fff;">0300-9641175</a></p>
+                <p>WhatsApp: <a href="https://wa.me/923325392236" target="_blank" style="color:#10b981;">0332-5392236</a></p>
+            </div>
+            <div>
+                <h4>Manufacturing Plant</h4>
+                <p>Super Life Electrical Industries,<br>G.T. Road, Gujranwala, Punjab, Pakistan.</p>
+                <p style="color:#10b981; font-weight:600;">Open for Direct Factory Visits &amp; Dealer Inquiries</p>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Super Life Electrical Industries, Gujranwala. All Rights Reserved.</div>
+    </footer>
+
+    <a href="https://wa.me/923325392236?text=Assalam-o-Alaikum!%20Mujhe%20Super%20Life%20Fans%20ke%20baare%20mein%20maloomat%20chahiye." target="_blank" class="float-wa">WhatsApp Order</a>
+
+    <script>
+        const fanInput = document.getElementById('fanCount');
+        const hoursInput = document.getElementById('hoursCount');
+        const fanDisplay = document.getElementById('fanCountDisplay');
+        const hoursDisplay = document.getElementById('hoursDisplay');
+        const savingsDisplay = document.getElementById('yearlySavings');
+
+        function calculateSavings() {
+            const fans = parseInt(fanInput.value);
+            const hours = parseInt(hoursInput.value);
+            fanDisplay.textContent = fans + (fans === 1 ? ' Fan' : ' Fans');
+            hoursDisplay.textContent = hours + ' Hours/day';
+            const wattsSaved = fans * 70;
+            const kwhSavedPerYear = (wattsSaved * hours * 365) / 1000;
+            const pkrSaved = Math.round(kwhSavedPerYear * 60);
+            savingsDisplay.textContent = 'Rs. ' + pkrSaved.toLocaleString() + ' / year';
+        }
+        fanInput.addEventListener('input', calculateSavings);
+        hoursInput.addEventListener('input', calculateSavings);
+    </script>
+</body>
+</html>
